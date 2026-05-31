@@ -1,0 +1,8 @@
+La ruta se encarga de recibir una solicitud del usuario y devolver una respuesta en
+formato JSON. De esta manera, permite que la aplicación intercambie información de forma
+organizada.
+
+El método POST es útil en una aplicación comunitaria porque permite enviar y guardar datos 
+que proporcionan los miembros de la comunidad, como comentarios, solicitudes, sugerencias o 
+reportes. Esto facilita la comunicación y la participación de las personas dentro de la 
+plataforma.
